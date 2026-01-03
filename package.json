@@ -6,9 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "format": "prettier --write \"app/**/*.{ts,tsx}\" \"components/**/*.{ts,tsx}\" \"services/**/*.ts\""
   },
   "dependencies": {
+    "@headlessui/react": "^2.2.9",
     "next": "16.1.1",
     "react": "19.2.3",
     "react-dom": "19.2.3"
